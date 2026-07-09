@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>lab1_2</title>
+</head>
+<body>
+    <h4>เขียน Pseudocode คำนวณพื้นที่วงกลม รับคา radius, คำนวณ area = π × r²</h4>
+    <pre>
+        BEGIN
+        INPUT radius
+        SET PI = 3.14159
+        SET area = PI * radius * radius
+        OUTPUT "Area of the circle is: " + area
+        END
+    </pre>
+
+    <h4>เขียน Pseudocode คำนวณเกรด รับคาคะแนน 0-100, แสดงเกรด A/B/C/D/F</h4>
+    <pre>
+        BEGIN
+            INPUT score
+
+            IF score >= 80 THEN
+                OUTPUT "Grade A"
+            ELSE IF score >= 70 THEN
+                OUTPUT "Grade B"
+            ELSE IF score >= 60 THEN
+                OUTPUT "Grade C"
+            ELSE IF score >= 50 THEN
+                OUTPUT "Grade D"
+            ELSE
+                OUTPUT "Grade F"
+            END IF
+        END
+    </pre>
+
+    <h4>เขียน Pseudocode หาคาสูงสุดใน 3 จำนวน รับคา 3 จำนวน, แสดงคาสูงสุด</h4>
+    <pre>
+        BEGIN
+            INPUT num1
+            INPUT num2
+            INPUT num3
+
+            SET max = num1
+
+            IF num2 > max THEN
+                SET max = num2
+            END IF
+
+            IF num3 > max THEN
+                SET max = num3
+            END IF
+
+            OUTPUT "Maximum number is: " + max
+        END
+    </pre>
+    
+    <script src="lab1_2.js"></script>
+</body>
+</html>

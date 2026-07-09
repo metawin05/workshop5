@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>lab8_2</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: rgb(234, 234, 234);
+            margin: 40px;
+        }
+
+        .container {
+            width: 720px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            margin-bottom: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+            margin-bottom: 15px;
+        }
+
+        table,
+        th,
+        td {
+            border: 1px solid black;
+        }
+
+        th,
+        td {
+            padding: 8px;
+            text-align: center;
+        }
+
+        .summary-table {
+            margin-top: 20px;
+            width: 60%;
+            margin-left: auto;
+            margin-right: 0;
+            border: none;
+        }
+
+        .summary-table th,
+        .summary-table td {
+            border: none;
+            padding: 8px 15px;
+        }
+
+        .summary-table th {
+            text-align: right;
+            background-color: #f9f9f9;
+        }
+
+        .summary-table td {
+            text-align: right;
+            font-weight: bold;
+        }
+
+        .summary-table .total-row th,
+        .summary-table .total-row td {
+            border-top: 2px solid black;
+            border-bottom: 2px double black;
+            background-color: #e6e6e6;
+            font-size: 16px;
+        }
+
+        h3 {
+            border-bottom: 2px solid #ccc;
+            padding-bottom: 5px;
+            color: #333;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h2>ใบเสร็จรับเงิน (ระบบขายสินค้า)</h2>
+
+        <h3>1. ตารางสินค้า (สร้างด้วย for loop)</h3>
+        <div id="table-for"></div>
+
+        <h3>2. ตารางสินค้า (สร้างด้วย while loop)</h3>
+        <div id="table-while"></div>
+
+        <h3>3. ตารางสินค้า (สร้างด้วย do-while loop)</h3>
+        <div id="table-dowhile"></div>
+
+        <h3>สรุปยอดการสั่งซื้อ</h3>
+        <div id="summary"></div>
+    </div>
+
+    <script src="lab8_2.js"></script>
+</body>
+
+</html>

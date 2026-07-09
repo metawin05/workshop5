@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>lab4_2a</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            margin: 20px;
+            padding: 20px;
+            background-color: whitesmoke;
+        }
+
+        h3 {
+            color: rgb(66, 66, 66);
+        }
+
+        .container {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            background-color: lightblue;
+            padding: 20px;
+            border-radius: 15px;
+        }
+
+        label {
+            font-size: 13px;
+            color: rgb(100, 100, 100);
+        }
+
+        input {
+            width: 300px;
+            margin-top: 5px;
+            border: none;
+            padding: 7.5px 5px;
+            border-radius: 7.5px;
+            background-color: rgb(233, 249, 255);
+            box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.1);
+            border: 1px solid rgb(226, 247, 255);
+            margin-bottom: 20px;
+        }
+        
+        select {
+            margin-top: 5px;
+            border: none;
+            padding: 7.5px 5px;
+            border-radius: 7.5px;
+            background-color: rgb(233, 249, 255);
+            box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.1);
+            border: 1px solid rgb(226, 247, 255);
+            margin-bottom: 20px;
+        }
+        
+        input:focus {
+            outline: none;
+        }
+
+        input::placeholder {
+            color: rgb(177, 177, 177);
+        }
+        
+        button {
+            width: 100%;
+            border: none;
+            padding: 10px;
+            cursor: pointer;
+            border-radius: 7.5px;
+            background-image: linear-gradient(to right, rgb(65, 163, 196), rgb(72, 181, 217));
+            border: 1px solid rgb(72, 181, 217);
+            color: white;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>เลือกสินค้า</h2>
+
+        <label>สินค้า</label>
+
+        <select id="product">
+            <option value="เมาส์">เมาส์ (300)</option>
+            <option value="คีย์บอร์ด">คีย์บอร์ด (800)</option>
+            <option value="จอภาพ">จอภาพ (4500)</option>
+        </select>
+
+        <label>ราคา</label>
+        <input type="number" id="price">
+
+        <label>จำนวน</label>
+        <input type="number" id="qty">
+
+        <button onclick="addCart()">
+            เพิ่มลงตะกร้า
+        </button>
+
+    </div>
+
+    <script src="lab4_2a.js"></script>
+</body>
+
+</html>

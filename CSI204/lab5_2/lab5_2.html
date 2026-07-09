@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>lab5_2</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: rgb(234, 234, 234);
+            margin: 40px;
+        }
+
+        .container {
+            width: 600px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        table,
+        th,
+        td {
+            border: 1px solid black;
+        }
+
+        th,
+        td {
+            padding: 8px;
+            text-align: center;
+        }
+
+        .dark {
+            background: #222;
+            color: white;
+        }
+
+        .dark table,
+        .dark th,
+        .dark td {
+            border: 1px solid white;
+        }
+
+        button {
+            margin-top: 15px;
+            border: none;
+            border-radius: 10px;
+            padding: 10px 20px;
+            cursor: pointer;
+        }
+
+        #result {
+            margin-top: 15px;
+            font-weight: bold;
+            background-color: rgb(217, 217, 217);
+            border-radius: 10px;
+            padding: 10px;
+        }
+
+        p {
+            font-size: 14px;
+            color: rgb(74, 74, 74)
+        }
+    </style>
+
+</head>
+
+<body>
+    <div class="container">
+
+        <h2>ระบบคำนวณค่าจัดส่ง</h2>
+
+        <label>ราคาสินค้า</label>
+        <input type="number" id="price">
+        <label>วิธีจัดส่ง</label>
+        <select id="shipping">
+            <option value="50">EMS (50 บาท)</option>
+            <option value="30">ลงทะเบียน (30 บาท)</option>
+            <option value="15">ธรรมดา (15 บาท)</option>
+        </select>
+        <button onclick="calculateShipping()">
+            คำนวณค่าจัดส่ง
+        </button>
+        <p>ซื้อครบ 500 ฟรีค่าจัดส่ง</p>
+
+        <div id="result"></div>
+    </div>
+
+    <script src="lab5_2.js"></script>
+
+</body>
+
+</html>

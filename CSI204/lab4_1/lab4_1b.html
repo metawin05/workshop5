@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>lab4_1b</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: rgb(234, 234, 234);
+            margin: 40px;
+        }
+
+        .container {
+            width: 600px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        table,
+        th,
+        td {
+            border: 1px solid black;
+        }
+
+        th,
+        td {
+            padding: 8px;
+            text-align: center;
+        }
+
+        .dark {
+            background: #222;
+            color: white;
+        }
+
+        .dark table,
+        .dark th,
+        .dark td {
+            border: 1px solid white;
+        }
+
+        button {
+            margin-top: 15px;
+            border: none;
+            border-radius: 10px;
+            padding: 10px 20px;
+            cursor: pointer;
+        }
+    </style>
+
+</head>
+
+<body>
+    <div class="container" id="container">
+        <h3>ข้อมูลที่บันทึก</h3>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>ชื่อ</th>
+                    <th>อีเมล</th>
+                    <th>เบอร์โทร</th>
+                    <th>Theme</th>
+                </tr>
+            </thead>
+
+            <tbody id="userTable"></tbody>
+        </table>
+
+        <button onclick="changeTheme()">เปลี่ยน Theme</button>
+        <button onclick="clearData()">ล้างข้อมูล</button>
+    </div>
+
+    <script src="lab4_1b.js"></script>
+</body>
+
+</html>

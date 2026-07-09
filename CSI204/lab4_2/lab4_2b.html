@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>lab4_2b</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: rgb(234, 234, 234);
+            margin: 40px;
+        }
+
+        .container {
+            width: 600px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        table,
+        th,
+        td {
+            border: 1px solid black;
+        }
+
+        th,
+        td {
+            padding: 8px;
+            text-align: center;
+        }
+
+        .dark {
+            background: #222;
+            color: white;
+        }
+
+        .dark table,
+        .dark th,
+        .dark td {
+            border: 1px solid white;
+        }
+
+        button {
+            margin-top: 15px;
+            border: none;
+            border-radius: 10px;
+            padding: 10px 20px;
+            cursor: pointer;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h3>ตะกร้าสินค้า</h3>
+
+        <table>
+
+            <tr>
+                <th>สินค้า</th>
+                <th>ราคา</th>
+                <th>จำนวน</th>
+                <th>รวม</th>
+            </tr>
+
+            <tbody id="cartTable">
+
+            </tbody>
+
+        </table>
+
+        <h3 id="total"></h3>
+
+        <button onclick="clearCart()">
+            ล้างตะกร้า
+        </button>
+
+    </div>
+
+    <script src="lab4_2b.js"></script>
+
+</body>
+
+</html>
